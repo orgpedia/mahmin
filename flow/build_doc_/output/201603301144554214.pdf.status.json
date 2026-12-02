@@ -6,7 +6,7 @@
     "sha256": "08063db6ca2d4db0acd510b398c53cc4b164e3e399eff46ddadbd0b87cf654f4"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "201603301144554214.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,31 +19,36 @@
       "budget_ocr": "5561531aa7e3fe95 340d74e7b81a52bc 1",
       "gcv_page": "- - 0",
       "words": "fcf74efe400de168 e5cbf5aabc110e31 1",
-      "text_check": "c2a3f9c42897bbc7 33cb6e2877f574bc 1",
-      "shapes": "- - 1",
-      "lines": "2c667b72f69c9bce 144f9bfeba360505 1",
-      "layout": "97a5803bdd4b3010 a738c2aeb1611710 1",
-      "tables": "a216cd12e47925c9 1f774c18827a34f2 1",
-      "table_check": "72fb7bc376edec43 625037582de7cc17 1",
-      "split": "5de3ca85d717444b 0eb6f9c28df08b52 1",
-      "roles": "573b0240d7fd26ce 31123e5b325ad6df 1",
-      "lists": "8dc7622b4caf3cb2 26216e280c160b4e 1",
-      "role_check": "4febfa459ee2fdc8 122d29538f70ba3c 1",
-      "block_check": "d40dffc306bb9f42 c2e616b6501d69f4 1",
-      "values": "1b2cb56f76542165 a92c23d76450f6e9 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "dccf59cd33aab640 f8890e5a06b1add3 1",
+      "shapes": "20fd65281669169e 91905fb87025c36e 1",
+      "lines": "a370a9fbf24b3532 a8402f11f3f8887d 1",
+      "layout": "9c521e07f291c968 72f53e9e888570e0 1",
+      "tables": "a408e5a2271b4bb3 b3509b871b6991a9 1",
+      "table_check": "325504ea49f4080c 7fbada831c0e0700 1",
+      "split": "006605f7b3a46e11 3b170eaa98100a0a 1",
+      "roles": "d4ccecc27a4464c6 1cdba756b32ace59 1",
+      "lists": "1c559c8c42187105 e7ba6b867cc96a52 1",
+      "role_check": "2ed08e155e56da3d f9358a6a9dc0651d 1",
+      "block_check": "ce39cf45c5340f1c 1c1738b2ce13c83e 1",
+      "values": "c34e3d22fbc9875f 654ded384b54d31d 1",
+      "issues_report": "b691ad46064d0e44 - 1",
+      "repeats_report": "53641a21c657ab3b - 1",
+      "tables_report": "846aca2532781010 - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 6,
+    "total": 4,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
-        "count": 6,
+        "count": 3,
         "step": "block_check"
+      },
+      "core:section_inferred": {
+        "severity": "info",
+        "count": 1,
+        "step": "role_check"
       }
     }
   },
@@ -61,22 +66,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +91,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "a0558b2cc430c8be"
+      "config_hash": "ce9774ff352ebdd2"
     },
     "lists": {
       "task": "list_finder",
@@ -127,15 +132,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/201603301144554214.pdf.govdoc.json.zst",
-    "sha256": "6767b3d4d54bda98a702cde4b887b0590622144d7b08548062817f20c8f3716a",
-    "size": 32231,
-    "revision": 19
+    "sha256": "de5067aaa70f1c58e9b1b010ccab4689eaee1bc55563dd9fce6a4adbecf12e39",
+    "size": 36870,
+    "revision": 31
   },
   "pages": 5,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "e40256cf5d9aacb3"
 }

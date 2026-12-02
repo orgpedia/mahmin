@@ -6,7 +6,7 @@
     "sha256": "d7767d130b05362093c4f39e9652d71f7145ad30d0b387d9969100489d2972d5"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "201903081810397814.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,21 +19,21 @@
       "budget_ocr": "6f1df0e0aeca8146 a28f0107d9950c35 1",
       "gcv_page": "- - 0",
       "words": "9d0ee94a96c4a739 d5161e15d301df2d 1",
-      "text_check": "66a37006f9a170fe 24155bb89c9d58a5 1",
-      "shapes": "- - 1",
-      "lines": "0cb4b270d99f1c27 9aa5728f40e70879 1",
-      "layout": "ef0bc0a1dc79e3b3 d8536033f3f36c9d 1",
-      "tables": "76faaffad583b06f bd8e62c5ae960e89 1",
-      "table_check": "a855979fb577fb93 f617c7bd098a7737 1",
-      "split": "701379ee28d3a09e ee869efa7cbb2eb8 1",
-      "roles": "33a1cb3008722064 9b3276a3f3f2c75c 1",
-      "lists": "be74e62d0c80f31f abe03f22b3c92093 1",
-      "role_check": "2b29cd2bdf50d8f0 8e7bb4e970b5d90d 1",
-      "block_check": "59d57a3adde44d78 b5bafa22124ec39d 1",
-      "values": "bd16a61cc75d5307 691b8b7f5b2a27b7 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "986e892aa28d9768 53a7603e15412457 1",
+      "shapes": "fd38f31920ef890a 816d680836e8d1f7 1",
+      "lines": "9eb5c6e6f2f6b1c0 ca37519638c1cabe 1",
+      "layout": "6b775b7aa0b07166 66f9284b5cfae060 1",
+      "tables": "e76c4fefcfb7d1d9 510c1b141519c3f7 1",
+      "table_check": "5b94b3fe0698b862 cf9f7f8205450820 1",
+      "split": "033a732b561f6192 a2b7b646f2eb5d3c 1",
+      "roles": "82f54ccb2c97dddb 01e7fcd19a0d21be 1",
+      "lists": "20b0b85406196c0a ae6904bfa1ab5e74 1",
+      "role_check": "d7d0e04d823c5067 784132341cc2692e 1",
+      "block_check": "4a017d43e1f0994f 82f48c98d566f33f 1",
+      "values": "04189208bf82b188 770ca9beb67b8c54 1",
+      "issues_report": "3835b42c295df081 - 1",
+      "repeats_report": "f2a760c03b6128dd - 1",
+      "tables_report": "ab5d162fa4d08863 - 1"
     }
   },
   "status": "done",
@@ -47,8 +47,13 @@
       },
       "core:table_review": {
         "severity": "info",
-        "count": 3,
+        "count": 2,
         "step": "block_check"
+      },
+      "core:table_rows_missing": {
+        "severity": "warning",
+        "count": 1,
+        "step": "table_check"
       },
       "core:text_suspect": {
         "severity": "info",
@@ -71,22 +76,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -96,7 +101,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "a0558b2cc430c8be"
+      "config_hash": "ce9774ff352ebdd2"
     },
     "lists": {
       "task": "list_finder",
@@ -137,15 +142,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/201903081810397814.pdf.govdoc.json.zst",
-    "sha256": "06e5cb69bd5e9d5533275659a038ac945f396c5937522e70bcc31fafc035d294",
-    "size": 42625,
-    "revision": 19
+    "sha256": "809f7066f4bfbea17b0f066adf6384b2050ab45c84483f10a3517796c587a3d5",
+    "size": 58246,
+    "revision": 31
   },
   "pages": 6,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "e40256cf5d9aacb3"
 }
